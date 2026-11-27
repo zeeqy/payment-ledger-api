@@ -6,7 +6,7 @@ services:
       POSTGRES_USER: ledger
       POSTGRES_PASSWORD: ledger
     ports:
-      - "55433:5432"   # 55432 is used by project 01
+      - "${DB_PORT:-54433}:5432"   # 55432 is used by project 01; 55294-56097 can be reserved by Windows
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ledger -d ledger"]
       interval: 2s

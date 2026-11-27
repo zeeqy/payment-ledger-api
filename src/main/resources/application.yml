@@ -2,7 +2,7 @@ spring:
   application:
     name: payment-ledger-api
   datasource:
-    url: ${DB_URL:jdbc:postgresql://localhost:55433/ledger}
+    url: ${DB_URL:jdbc:postgresql://localhost:54433/ledger}
     username: ${DB_USER:ledger}
     password: ${DB_PASSWORD:ledger}
     hikari:

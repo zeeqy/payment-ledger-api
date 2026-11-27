@@ -87,7 +87,7 @@ k6, Docker Compose, GitHub Actions, Spotless (Palantir format).
 Needs Docker and JDK 25 (or only Docker for the all-in-container option).
 
 ```bash
-# Option A: everything in Docker (API on :8080, Postgres on :55433)
+# Option A: everything in Docker (API on :8080, Postgres on :54433, change with DB_PORT)
 docker compose --profile app up -d --build
 # open http://localhost:8080/docs   (admin: admin@ledger.local / admin-dev-password, dev only)
 
